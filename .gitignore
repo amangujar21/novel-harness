@@ -4,3 +4,7 @@
 .claude/settings.local.json
 # Python cache
 __pycache__/
+# Built manuscript output
+novel/manuscript.md
+# Crash dumps
+*.stackdump
